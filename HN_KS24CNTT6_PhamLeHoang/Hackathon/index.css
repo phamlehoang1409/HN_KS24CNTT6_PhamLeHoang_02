@@ -1,0 +1,260 @@
+
+body{
+    width: 100%;
+}
+h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+.container{
+    position: relative;
+    width: 100%;
+    background-color: white;
+    padding: 70px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 50px;
+}
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+
+}
+ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+header img{
+    position: absolute;
+    width: 150px;
+    left: 65%;
+    bottom: 30%;
+    width: 200px;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    box-shadow: 0 20px 8px rgba(78, 77, 77, 0.1);
+    margin: 0 auto;
+}
+ header button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: red;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+main{
+    margin: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+}
+.main1{
+    background-color: rgb(168, 214, 243);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    
+}
+main a{
+    text-decoration: none;
+    color: black;
+    display: flex;
+    justify-content: flex-end;
+    padding: 30px;
+    color: blue;
+    margin-right: 50px;
+
+}
+main h4{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 24px;
+    margin-bottom: 10px;
+    display: inline-block;
+    margin-left: 20px;
+}
+main .card{
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: inline-block;
+    width: 40%;
+    background-color: white;
+    margin-left: 50px;
+}
+.main1 p{
+    font-size: 16px;
+    line-height: 1.5;
+} 
+.featured-works {
+    margin: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.featured-works h2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.work-item {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 50px;
+    align-items: flex-start;
+}
+
+.work-item img {
+    width: 250px;
+    height: 200px;
+    border-radius: 8px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.work-content {
+    flex: 1;
+}
+
+.work-content h3 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.work-content .year {
+    display: inline-block;
+    background-color: #333;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+.work-content .category {
+    font-size: 16px;
+    color: #999;
+}
+
+.work-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #666;
+    margin-top: 15px;
+}
+footer{
+    background-color: white;
+    color: black;
+    text-align: center;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 50px;
+    font-size: 20px;
+}
+.footer-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.social-icons {
+    margin-bottom: 15px;
+}
+footer .social-icons a {
+    color: black;
+    margin: 0 10px;
+    font-size: 24px;
+    text-decoration: none;
+}
+footer .social-icons a:hover {
+    color: red;
+}
+footer p {
+    font-size: 14px;
+    color: #666;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 30px;
+        margin: 20px;
+    }
+    header ul {
+       overflow: hidden;
+        gap: 10px;
+    }
+    header img {
+        width: 120px;
+        left: 50%;
+    }
+    main {
+        margin: 20px;
+    }   
+    main .card {
+        width: 100%;
+        margin-left: 0;
+    }
+    .work-item {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .work-item img {
+        width: 100%;
+        height: auto;
+    }
+    .featured-works {
+        margin: 20px;
+    } 
+    h1 {
+        font-size: 32px;
+    }
+}
+@media (max-width: 480px) {
+    .container {
+        padding: 15px;
+        margin: 10px;
+    }
+    .main1 p {
+        font-size: 14px;
+    }
+    .main1 .card{
+        width: 90%;
+        margin-left: 0;
+        font-size: 10px;
+        display: flex;
+    }
+    h1 {
+        font-size: 24px;
+    }
+    
+    main h4 {
+        font-size: 18px;
+    }
+    .card {
+        padding: 15px;
+        width: 15%;
+    }
+    footer .featured-works h2 {
+       text-align: center;
+    }
+    header ul {
+        display: none;
+        gap: 10px;
+    }
+    header img {
+       justify-content: center;
+        left: 75%;
+       top: 60%;
+    }
+}
